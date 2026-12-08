@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://net968.github.io/ainews-site/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://net968.github.io/ainews-site/p/1335-open-webui-v0-14-0-komandy-ta-programovani-avtomatyzacii.html</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1334-cohere-transcribe-2-nova-zaavka-na-liderstvo-u-rozpiznavanni.html</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1333-cba-pobuduvala-agentnyj-data-lineage-z-bedrock-agentcore-cas.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1332-amazon-bedrock-agentcore-gateway-odna-tocka-avtoryzacii-dla-.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
@@ -500,5 +501,4 @@
 <url><loc>https://net968.github.io/ainews-site/p/838-reka-ai-vypustyla-rho-1-odna-model-dla-tekstu-video-ta-robot.html</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/837-thyme-ai-instrument-dla-revers-inzyniryngu-android-i-ios.html</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/836-self-bench-ocinujte-ai-agentiv-na-vlasnomu-kodi-a-ne-cuzyh-t.html</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://net968.github.io/ainews-site/p/835-vllm-vyvela-v0-31-0-deepseek-v4-1-ta-svydkyj-restart.html</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq></url>
 </urlset>
