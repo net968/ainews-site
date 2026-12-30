@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://net968.github.io/ainews-site/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://net968.github.io/ainews-site/p/1458-2026-rik-koly-my-perestaly-pysaty-kod-oglad-infoworld.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1457-alibaba-qwen-predstavyla-model-redaguvanna-zobrazen-qwen-ima.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1456-basequant-kvantyzacia-lokal-nyh-llm-iz-minimal-nymy-vtratamy.html</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/1455-pytorch-otrymav-100-pryskorenna-index-select-na-amd-gpu.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq></url>
@@ -500,5 +501,4 @@
 <url><loc>https://net968.github.io/ainews-site/p/961-deepseek-vidkryla-kod-inferens-rusia-deepinfer.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/960-vibecoding-aot-kompilator-dla-typescript-za-10.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq></url>
 <url><loc>https://net968.github.io/ainews-site/p/959-torchtpu-natyvnyj-pytorch-dla-tpu-vid-google-i-meta.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq></url>
-<url><loc>https://net968.github.io/ainews-site/p/958-torchneuron-natyvnyj-pytorch-bekend-dla-aws-trainium.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq></url>
 </urlset>
